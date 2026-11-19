@@ -1,0 +1,24 @@
+{
+  "app": "api-service",
+  "expected_replicas": 3,
+  "utc": "2026-11-19T21:21:42.241309+00:00",
+  "deleted_pod": "api-deployment-dcb988977-26fkl",
+  "before_uids": [
+    "0c1aa1d8-b456-4f61-9f57-7a767c23738a",
+    "2cb4c280-cf1d-4d38-97c4-dadabd87ada1",
+    "4f892d28-e9d4-4af2-996c-642f78e9403b"
+  ],
+  "after_uids": [
+    "4f892d28-e9d4-4af2-996c-642f78e9403b",
+    "c58c9e1c-28df-4955-a709-132f2a794a9f",
+    "2cb4c280-cf1d-4d38-97c4-dadabd87ada1"
+  ],
+  "recovery_seconds": 9.39,
+  "recovered_within_30s": true,
+  "requests": 56,
+  "failed_requests": 0,
+  "replicaset_creation_event_seen": true,
+  "event_note": "Events corroborate ownership; API timestamps and UIDs establish this replacement.",
+  "token": "SELF_HEALED",
+  "scope": "One targeted Pod deletion and sampled traffic; not node-failure proof or a universal zero-downtime guarantee."
+}

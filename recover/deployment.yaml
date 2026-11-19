@@ -4,7 +4,7 @@ kind: Deployment
 metadata:
   name: api-deployment
 spec:
-  replicas: 1
+  replicas: 3
   selector:
     matchLabels:
       app: api-service
@@ -22,3 +22,25 @@ spec:
         env:
         - name: STARTUP_DELAY_SECONDS
           value: '6'
+        resources:
+          requests:
+            cpu: 100m
+            memory: 32Mi
+        readinessProbe:
+          httpGet:
+            path: /healthz
+            port: 8080
+          initialDelaySeconds: 8
+          periodSeconds: 2
+          timeoutSeconds: 1
+        livenessProbe:
+          httpGet:
+            path: /healthz
+            port: 8080
+          initialDelaySeconds: 8
+          periodSeconds: 2
+          timeoutSeconds: 1
+        lifecycle:
+          preStop:
+            sleep:
+              seconds: 3
