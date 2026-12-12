@@ -1,0 +1,2 @@
+NAME         REFERENCE                      TARGETS              MINPODS   MAXPODS   REPLICAS   AGE
+worker-hpa   Deployment/worker-deployment   cpu: <unknown>/50%   2         5         2          52s

@@ -65,12 +65,15 @@ spec:
     apiVersion: apps/v1
     kind: Deployment
     name: worker-deployment
-  minReplicas: 1
-  maxReplicas: 1  # TODO: choose a bound greater than minReplicas
+  # 2 minimum: one worker can be deleted in the recovery test while another keeps serving.
+  # 5 maximum: 5 x 500m CPU limit = 2.5 CPUs, which fits inside Docker Desktop on this Mac.
+  minReplicas: 2
+  maxReplicas: 5
   metrics:
   - type: Resource
     resource:
       name: cpu
       target:
         type: Utilization
-        averageUtilization: 0  # TODO: choose a positive CPU percentage
+        # 50% of the 100m request = 50m average per worker before adding another.
+        averageUtilization: 50

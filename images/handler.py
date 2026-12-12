@@ -14,12 +14,7 @@ def resize_image(image_bytes):
     # Open the image, keep its proportions and return PNG bytes.
     # The result must fit inside THUMBNAIL_SIZE.
     with Image.open(io.BytesIO(image_bytes)) as image:
-        # thumbnail() shrinks in place, keeps the aspect ratio
-        # and never enlarges a smaller image.
         image.thumbnail(THUMBNAIL_SIZE)
-        if image.mode == "CMYK":
-            # PNG cannot store CMYK (some JPEGs use it).
-            image = image.convert("RGB")
         output = io.BytesIO()
         image.save(output, format="PNG")
         return output.getvalue()
