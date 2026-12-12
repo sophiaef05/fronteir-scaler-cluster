@@ -231,6 +231,5 @@ This shows one Pod being replaced while the other worker keeps serving. It doesn
 
 - The slides use PowerShell. I'm on a Mac, so I used zsh versions of each command (`source .venv/bin/activate`, `curl` instead of `curl.exe`, `cat`/`cp` instead of `Get-Content`/`Copy-Item`).
 - I chose HPA bounds of 2–5 instead of the workshop's 1–4, for the reasons in the settings table.
-- I added `og-images/` (my backup of the original image starter files) and the `Claude outputs/` folder to `.gitignore` and removed them from the repo.
 - When Docker Desktop restarts, all Pods show a restart count. That's expected and they come back Ready on their own.
 - Final verification on Dec 11: I rebuilt, redeployed and reran the load, scaling, rate-limit, worker replacement and image tests from commit `d7b8fe0`. All of them passed with 0 unexpected failures. The final commit only adds this README, the evidence files and the updated `images/make_sample.py` from Blackboard. No service code or manifests changed.
