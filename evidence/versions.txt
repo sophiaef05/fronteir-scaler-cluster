@@ -1,0 +1,7 @@
+Fri Dec 11 18:53:41 CST 2026
+d7b8fe04b91ed79fdf3625b4ae8f75637523e469
+kind v0.33.0 go1.27.1 darwin/arm64
+Client Version: v1.36.1
+Kustomize Version: v5.8.1
+Server Version: v1.37.0
+Docker 29.7.2

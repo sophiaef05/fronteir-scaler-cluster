@@ -1,0 +1,22 @@
+{
+  "app": "worker",
+  "expected_replicas": 2,
+  "utc": "2026-12-12T01:10:28.052692+00:00",
+  "deleted_pod": "worker-deployment-7bdf77cd49-2kwzp",
+  "before_uids": [
+    "5dce5ba3-a2e1-42c0-bbd1-516456d6df4d",
+    "799e10cc-becf-46b7-8258-a09a7575d027"
+  ],
+  "after_uids": [
+    "cea09021-c31b-4fff-80cb-aa1dc0c54242",
+    "5dce5ba3-a2e1-42c0-bbd1-516456d6df4d"
+  ],
+  "recovery_seconds": 6.97,
+  "recovered_within_30s": true,
+  "requests": 41,
+  "failed_requests": 0,
+  "replicaset_creation_event_seen": true,
+  "event_note": "Events corroborate ownership; API timestamps and UIDs establish this replacement.",
+  "token": "SELF_HEALED",
+  "scope": "One targeted Pod deletion and sampled traffic; not node-failure proof or a universal zero-downtime guarantee."
+}

@@ -1,0 +1,13 @@
+{
+  "source_key": "uploads/check-1797038017127564000.png",
+  "output_key": "thumbnails/uploads/check-1797038017127564000.png.png",
+  "dimensions": [
+    128,
+    102
+  ],
+  "http_handler": "PASSED",
+  "duplicate_delivery": "PASSED",
+  "invalid_image": "PASSED",
+  "token": "SCALE_OK",
+  "scope": "Local HTTP function runtime and supplied filesystem event adapter; not managed cloud autoscaling or S3 notification verification"
+}

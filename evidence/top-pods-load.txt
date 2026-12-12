@@ -1,0 +1,7 @@
+Fri Dec 11 18:56:41 CST 2026
+NAME                                 CPU(cores)   MEMORY(bytes)   
+worker-deployment-7bdf77cd49-2kwzp   25m          5Mi             
+worker-deployment-7bdf77cd49-2szzk   1m           4Mi             
+worker-deployment-7bdf77cd49-7bqcj   11m          4Mi             
+worker-deployment-7bdf77cd49-qvd9f   95m          6Mi             
+worker-deployment-7bdf77cd49-vq2vd   205m         16Mi            

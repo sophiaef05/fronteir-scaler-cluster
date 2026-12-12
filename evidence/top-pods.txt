@@ -1,0 +1,9 @@
+Fri Dec 11 18:53:41 CST 2026
+NAME                                 CPU(cores)   MEMORY(bytes)   
+api-deployment-dcb988977-56hhv       2m           4Mi             
+api-deployment-dcb988977-bhhcv       3m           6Mi             
+api-deployment-dcb988977-btv4k       2m           13Mi            
+gateway-deployment-b6967bfb6-m2glq   1m           4Mi             
+gateway-deployment-b6967bfb6-zw97l   1m           12Mi            
+worker-deployment-7bdf77cd49-2kwzp   1m           4Mi             
+worker-deployment-7bdf77cd49-vq2vd   1m           14Mi            

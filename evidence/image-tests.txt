@@ -1,0 +1,13 @@
+test_duplicate_delivery_uses_same_output_key (__main__.ImageTests.test_duplicate_delivery_uses_same_output_key) ... ok
+test_handler_downloads_decoded_key_and_stores_png (__main__.ImageTests.test_handler_downloads_decoded_key_and_stores_png) ... ok
+test_invalid_image_does_not_upload (__main__.ImageTests.test_invalid_image_does_not_upload) ... ok
+test_invalid_raises_pillow_error (__main__.ImageTests.test_invalid_raises_pillow_error) ... ok
+test_multiple_records (__main__.ImageTests.test_multiple_records) ... ok
+test_output_event_is_ignored (__main__.ImageTests.test_output_event_is_ignored) ... ok
+test_resize_dimensions_and_format (__main__.ImageTests.test_resize_dimensions_and_format) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.136s
+
+OK
+IMAGE_LOGIC_OK: mocked storage checks only; local HTTP event delivery still required

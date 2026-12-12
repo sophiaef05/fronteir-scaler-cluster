@@ -1,0 +1,8 @@
+Fri Dec 11 18:53:41 CST 2026
+HTTP/1.1 200 OK
+Content-Type: application/json
+Date: Sat, 12 Dec 2026 00:53:41 GMT
+Content-Length: 30
+
+{"result":-512.9860409545852}
+

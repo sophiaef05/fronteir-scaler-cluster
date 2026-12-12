@@ -1,0 +1,1 @@
+{"token": "SCALE_OK", "key": "thumbnails/uploads/sample.png.png", "keys": ["thumbnails/uploads/sample.png.png"]}

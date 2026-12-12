@@ -1,0 +1,8 @@
+{
+  "seconds": 60,
+  "clients": 4,
+  "interval": 0.2,
+  "accepted": 1070,
+  "limited": 0,
+  "failed": 0
+}
