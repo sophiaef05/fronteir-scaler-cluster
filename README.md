@@ -206,8 +206,8 @@ This shows one Pod being replaced while the other worker keeps serving. It doesn
 ## Individual Cloud Phase Gate
 
 - **Deployment run:** On Dec 11 I rebuilt both images, loaded them into kind, applied `k8s/` and waited for both rollouts. `/work` returned HTTP 200 with a JSON result.
-- **Load observation:** My 60 second test pushed worker CPU to 139% of the 50% target. The HPA went from 2 to 5 workers in about 30 seconds. It came back to 2 about 5 minutes after the load stopped.
-- **Health signal:** I watched each worker's READY column and the HPA's CPU reading. After I deleted a worker, the new Pod had a new UID and showed 1/1 Ready in under 7 seconds, with no failed requests.
+- **Load observation:** My 60 second test pushed worker CPU to 139% of the 50% target. The HPA went from 2 to 5 workers in roughly 30 seconds. It came back to 2 about 5 minutes after the load stopped.
+- **Health signal:** I watched each worker's READY column and the HPA's CPU reading. After I deleted a worker, the new Pod had a new UID and showed 1/1 Ready in under 7 seconds with no failed requests.
 - **Setting I chose:** I set the minimum to 2 workers. With only 1, deleting it would leave nothing to serve requests. With 2, the replacement test had 0 failures.
 
 ## Evidence index
